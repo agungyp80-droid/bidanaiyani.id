@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Informasi Praktik Mandiri Bidan Aiyani di Setu, Tangerang Selatan. Hubungi 0857-7776-7001 untuk layanan kehamilan, persalinan, KB, nifas, bayi baru lahir, laktasi, Mom & Baby Care, Home Care, dan Newborn Photoshoot." />
+  <title>Praktik Mandiri Bidan Aiyani | Setu, Tangerang Selatan</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: {
+              50: '#F3F7F4',
+              100: '#E2ECE5',
+              200: '#C5D9CC',
+              500: '#5A936C',
+              600: '#4A7C59',
+              700: '#3B6347',
+              800: '#2E4E38',
+            },
+            peach: {
+              50: '#FDF2F0',
+              100: '#FCE5DF',
+              200: '#F9C9BC',
+              400: '#F4A261',
+              500: '#E78B44',
+            },
+            cream: '#FAF9F6',
+            charcoal: '#1F2937',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/js/css/style.css" />
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-sage-200 selection:text-sage-800">
+
+  <!-- Top Bar Kontak -->
+  <div class="bg-sage-800 text-white text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1 text-center sm:text-left">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-peach-400"></span>
+        <span class="font-medium">Praktik Mandiri Bidan Aiyani · Setu, Tangerang Selatan</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+6285777767001" class="inline-flex items-center gap-1.5 hover:text-peach-200 transition font-semibold">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-peach-400"></i>
+          Hubungi: 0857-7776-7001
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header id="navbar" class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-sage-100 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#beranda" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-sage-600 text-white flex items-center justify-center shadow-sm group-hover:bg-sage-700 transition">
+            <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <span class="block font-heading font-bold text-lg text-charcoal leading-tight">PMB Bidan Aiyani</span>
+            <span class="block text-xs text-sage-600 font-medium">Praktik Mandiri Bidan</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-600">
+          <a href="#beranda" class="hover:text-sage-600 transition">Beranda</a>
+          <a href="#profil" class="hover:text-sage-600 transition">Tentang</a>
+          <a href="#layanan" class="hover:text-sage-600 transition">Layanan</a>
+          <a href="#kalkulator-hpl" class="hover:text-sage-600 transition">Kalkulator HPL</a>
+          <a href="#edukasi" class="hover:text-sage-600 transition">Edukasi</a>
+          <a href="#jadwal-lokasi" class="hover:text-sage-600 transition">Lokasi & Kontak</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#reservasi" class="inline-flex items-center gap-2 bg-sage-600 hover:bg-sage-700 text-white font-semibold text-sm px-5 py-3 rounded-xl shadow-sm hover:shadow transition">
+            <i data-lucide="calendar-check" class="w-4 h-4"></i>
+            Buat Janji Temu
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigasi" aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden p-2.5 rounded-xl text-charcoal hover:bg-sage-100 transition">
+          <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+          <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-sage-100 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+      <a href="#beranda" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Beranda</a>
+      <a href="#profil" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Tentang Bidan</a>
+      <a href="#layanan" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Layanan Kebidanan</a>
+      <a href="#kalkulator-hpl" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Kalkulator HPL</a>
+      <a href="#edukasi" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Edukasi & FAQ</a>
+      <a href="#jadwal-lokasi" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-gray-700 hover:bg-sage-50 hover:text-sage-600">Lokasi & Kontak</a>
+      <div class="pt-2">
+        <a href="#reservasi" class="mobile-nav-link flex items-center justify-center gap-2 w-full bg-sage-600 text-white font-semibold py-3.5 rounded-xl shadow">
+          <i data-lucide="calendar-check" class="w-5 h-5"></i>
+          Buat Janji Temu Sekarang
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="beranda" class="relative overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Hero Content -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 bg-peach-100 text-sage-800 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold">
+              <i data-lucide="map-pin" class="w-4 h-4 text-sage-600"></i>
+              <span>Setu, Tangerang Selatan</span>
+            </div>
+
+            <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-charcoal leading-tight">
+              Mendampingi Setiap Langkah Kehamilan hingga Buah Hati Lahir dengan <span class="text-sage-600">Aman & Nyaman</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl">
+              Informasi layanan ibu dan bayi dari Praktik Mandiri Bidan Aiyani. Silakan hubungi praktik untuk mengonfirmasi layanan, jadwal, dan ketersediaan sebelum berkunjung.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+              <a href="#reservasi" class="inline-flex items-center justify-center gap-2.5 bg-sage-600 hover:bg-sage-700 text-white font-semibold text-base px-7 py-4 rounded-2xl shadow-md hover:shadow-lg transition">
+                <i data-lucide="calendar-plus" class="w-5 h-5"></i>
+                Reservasi Pemeriksaan
+              </a>
+              <a href="https://wa.me/6285777767001?text=Halo%20Bidan%20Aiyani%2C%20saya%20ingin%20bertanya%20tentang%20layanan." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-peach-50 text-charcoal border-2 border-sage-200 font-semibold text-base px-7 py-4 rounded-2xl transition">
+                <i data-lucide="message-circle" class="w-5 h-5 text-sage-600"></i>
+                Konsultasi WhatsApp
+              </a>
+            </div>
+
+            <!-- 3 Key Highlights -->
+            <div class="grid sm:grid-cols-3 gap-4 pt-6 border-t border-sage-100">
+              <div class="flex items-start gap-3">
+                <div class="p-2.5 rounded-xl bg-sage-100 text-sage-700 shrink-0">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="font-heading font-bold text-sm text-charcoal">Kehamilan</h2>
+                  <p class="text-xs text-gray-500 mt-0.5">Informasi pemeriksaan dan pendampingan</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="p-2.5 rounded-xl bg-peach-100 text-peach-500 shrink-0">
+                  <i data-lucide="sparkles" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="font-heading font-bold text-sm text-charcoal">Ibu & Bayi</h2>
+                  <p class="text-xs text-gray-500 mt-0.5">Nifas, laktasi, dan perawatan bayi baru lahir</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="p-2.5 rounded-xl bg-sage-100 text-sage-700 shrink-0">
+                  <i data-lucide="heart" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h2 class="font-heading font-bold text-sm text-charcoal">Mom & Baby Care</h2>
+                  <p class="text-xs text-gray-500 mt-0.5">Tanyakan layanan dan ketersediaan melalui WhatsApp</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image Card -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-sage-100">
+              <img
+                src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80"
+                alt="Ilustrasi pendampingan pemeriksaan kehamilan"
+                class="w-full h-[380px] sm:h-[460px] object-cover"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22600%22 viewBox=%220 0 800 600%22><rect fill=%22%23E2ECE5%22 width=%22800%22 height=%22600%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%233B6347%22>Pelayanan Kebidanan Hangat & Profesional</text></svg>'"
+              />
+              <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-4 rounded-2xl shadow-md flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-full bg-peach-100 text-peach-500 flex items-center justify-center font-bold">
+                    <i data-lucide="baby" class="w-6 h-6"></i>
+                  </div>
+                  <div>
+                    <p class="font-heading font-bold text-sm text-charcoal">Bidan Aiyani</p>
+                    <p class="text-xs text-gray-500">Praktik di Setu, Tangerang Selatan</p>
+                  </div>
+                </div>
+                <span class="bg-sage-100 text-sage-700 text-xs font-bold px-3 py-1.5 rounded-full">Info Praktik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROFIL BIDAN & LEGALITAS PRAKTIK -->
+    <section id="profil" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <!-- Photo & Badge -->
+          <div class="lg:col-span-5">
+            <div class="relative max-w-md mx-auto">
+              <div class="rounded-3xl overflow-hidden bg-peach-50 border-2 border-sage-100 shadow-lg">
+                <img
+                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"
+                  alt="Ilustrasi tenaga kesehatan"
+                  class="w-full h-[420px] object-cover object-top"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22700%22 viewBox=%220 0 600 700%22><rect fill=%22%23FDF2F0%22 width=%22600%22 height=%22700%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2222%22 fill=%22%234A7C59%22>Ilustrasi Bidan</text></svg>'"
+                />
+              </div>
+              <div class="mt-4 bg-sage-50 border border-sage-200 rounded-2xl p-4 text-center">
+                <p class="text-xs uppercase tracking-wider text-sage-600 font-semibold">Nama pada profil publik</p>
+                <p class="font-heading font-bold text-lg text-charcoal mt-0.5">Bidan Aiyani</p>
+                <a href="https://www.instagram.com/bidan.aiyani/" target="_blank" rel="noopener noreferrer" class="text-xs text-sage-700 underline">@bidan.aiyani</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio & Legalitas Details -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Tentang Praktik</span>
+              <h2 class="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-charcoal mt-1">
+                Praktik Mandiri Bidan Aiyani
+              </h2>
+            </div>
+
+            <p class="text-gray-600 leading-relaxed">
+              Profil publik menggunakan nama Bidan Aiyani dan mencantumkan layanan untuk ibu serta bayi. Nama lengkap, gelar, nomor registrasi, dan rincian legalitas tidak dicantumkan di sini karena belum dapat dikonfirmasi dari informasi publik yang tersedia.
+            </p>
+
+            <div class="bg-peach-50/70 border border-peach-200 rounded-2xl p-5">
+              <h3 class="font-heading font-bold text-base text-charcoal mb-2 flex items-center gap-2">
+                <i data-lucide="info" class="w-5 h-5 text-sage-600"></i>
+                Informasi layanan
+              </h3>
+              <p class="text-sm text-gray-700">Layanan, persyaratan, dan ketersediaan dapat berubah. Hubungi Bidan Aiyani sebelum datang untuk memperoleh informasi terbaru.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KATALOG LAYANAN KEBIDANAN -->
+    <section id="layanan" class="py-16 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Layanan Kami</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-charcoal mt-1">
+            Pelayanan Kebidanan Terpadu untuk Bunda & Buah Hati
+          </h2>
+          <p class="text-gray-600 mt-3">
+            Informasi publik mencantumkan layanan berikut. Konfirmasikan jenis layanan, jadwal, dan ketersediaan langsung kepada Bidan Aiyani.
+          </p>
+        </div>
+
+        <!-- Grid 6 Kartu Layanan -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1: ANC -->
+          <div onclick="openServiceModal('anc')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-5 group-hover:bg-sage-600 group-hover:text-white transition">
+                <i data-lucide="stethoscope" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Pemeriksaan Kehamilan (ANC)
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi pemeriksaan dan pendampingan kehamilan. Hubungi praktik untuk detail layanan dan jadwal.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 2: Persalinan -->
+          <div onclick="openServiceModal('persalinan')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center mb-5 group-hover:bg-peach-400 group-hover:text-white transition">
+                <i data-lucide="heart-pulse" class="w-7 h-7"></i>
+              </div>
+              <div class="flex items-center gap-2">
+                <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                  Persalinan
+                </h3>
+              </div>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi layanan persalinan. Hubungi praktik untuk mengonfirmasi ketersediaan dan prosedur.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 3: Nifas & Laktasi -->
+          <div onclick="openServiceModal('nifas')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-5 group-hover:bg-sage-600 group-hover:text-white transition">
+                <i data-lucide="flower-2" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Pemeriksaan Nifas & Laktasi
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi layanan nifas dan laktasi bagi ibu setelah persalinan. Konfirmasikan kebutuhan dan jadwal melalui WhatsApp.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 4: Perawatan Bayi Baru Lahir -->
+          <div onclick="openServiceModal('bayi')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center mb-5 group-hover:bg-peach-400 group-hover:text-white transition">
+                <i data-lucide="baby" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Perawatan Bayi Baru Lahir
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi perawatan bayi baru lahir. Tanyakan jenis layanan dan ketersediaannya kepada Bidan Aiyani.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 5: Keluarga Berencana -->
+          <div onclick="openServiceModal('kb')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-5 group-hover:bg-sage-600 group-hover:text-white transition">
+                <i data-lucide="shield" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Pelayanan Keluarga Berencana
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi layanan keluarga berencana (KB). Hubungi praktik untuk menanyakan metode yang tersedia.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 6: Mom & Baby Care -->
+          <div onclick="openServiceModal('spa')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center mb-5 group-hover:bg-peach-400 group-hover:text-white transition">
+                <i data-lucide="sparkles" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Mom & Baby Care
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Informasi perawatan ibu dan bayi. Rincian layanan dapat dikonfirmasi melalui WhatsApp.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 7: Home Care -->
+          <div onclick="openServiceModal('homecare')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center mb-5 group-hover:bg-sage-600 group-hover:text-white transition">
+                <i data-lucide="house" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Home Care
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Layanan kunjungan rumah tercantum pada profil publik. Hubungi praktik untuk rincian, cakupan area, dan ketersediaan.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+
+          <!-- Card 8: Newborn Photoshoot -->
+          <div onclick="openServiceModal('photoshoot')" role="button" tabindex="0" class="service-card group bg-white rounded-3xl p-7 border border-sage-100 shadow-sm hover:shadow-xl hover:border-sage-300 transition-all cursor-pointer flex flex-col justify-between">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center mb-5 group-hover:bg-peach-400 group-hover:text-white transition">
+                <i data-lucide="camera" class="w-7 h-7"></i>
+              </div>
+              <h3 class="font-heading font-bold text-xl text-charcoal group-hover:text-sage-600 transition">
+                Newborn Photoshoot
+              </h3>
+              <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">
+                Sesi foto bayi baru lahir tercantum pada profil publik. Hubungi praktik untuk menanyakan rincian dan ketersediaan.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-sm font-semibold text-sage-600">
+              <span>Lihat Detail & Persiapan</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FITUR INTERAKTIF: KALKULATOR HPL -->
+    <section id="kalkulator-hpl" class="py-16 lg:py-24 bg-sage-600 text-white relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Info & Input -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 bg-white/15 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+              <i data-lucide="calculator" class="w-4 h-4 text-peach-200"></i>
+              <span>Alat Bantu Bunda (Rumus Naegele)</span>
+            </div>
+
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl leading-tight">
+              Kalkulator Hari Perkiraan Lahir (HPL) & Usia Kehamilan
+            </h2>
+
+            <p class="text-sage-100 text-sm sm:text-base leading-relaxed">
+              Masukkan tanggal <strong>Hari Pertama Haid Terakhir (HPHT)</strong> Bunda untuk mengetahui perkiraan tanggal kelahiran buah hati, usia kehamilan saat ini, serta rekomendasi pemeriksaan di trimester berjalan.
+            </p>
+
+            <form id="hpl-form" class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-6 space-y-4">
+              <div>
+                <label for="hpht-input" class="block text-sm font-semibold mb-2">
+                  Pilih Tanggal HPHT (Hari Pertama Haid Terakhir)
+                </label>
+                <input
+                  type="date"
+                  id="hpht-input"
+                  required
+                  class="w-full px-4 py-3.5 rounded-xl bg-white text-charcoal font-medium text-base focus:outline-none focus:ring-4 focus:ring-peach-400/50"
+                />
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-peach-400 hover:bg-peach-500 text-charcoal font-heading font-bold text-base py-4 rounded-xl shadow-md transition flex items-center justify-center gap-2"
+              >
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Hitung Perkiraan Lahir
+              </button>
+              <p id="hpl-error" class="hidden text-xs bg-red-500/90 text-white px-3 py-2 rounded-lg font-medium"></p>
+            </form>
+          </div>
+
+          <!-- Right Result Card -->
+          <div class="lg:col-span-6">
+            <div id="hpl-result-card" class="bg-white text-charcoal rounded-3xl p-6 sm:p-8 shadow-2xl border border-sage-100">
+              <!-- Initial Placeholder State -->
+              <div id="hpl-placeholder" class="text-center py-8 space-y-4">
+                <div class="w-16 h-16 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center mx-auto">
+                  <i data-lucide="calendar-heart" class="w-8 h-8"></i>
+                </div>
+                <h3 class="font-heading font-bold text-xl text-charcoal">Hasil Perhitungan Muncul di Sini</h3>
+                <p class="text-sm text-gray-500 max-w-md mx-auto">
+                  Silakan pilih tanggal hari pertama menstruasi terakhir Bunda di samping, lalu tekan tombol <strong>Hitung Perkiraan Lahir</strong>.
+                </p>
+              </div>
+
+              <!-- Calculated Result State -->
+              <div id="hpl-output" class="hidden space-y-6">
+                <div class="flex items-center justify-between border-b border-gray-100 pb-4">
+                  <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-sage-600">Estimasi Hari Perkiraan Lahir</span>
+                    <p id="res-hpl-date" class="font-heading font-extrabold text-2xl sm:text-3xl text-sage-700 mt-1">-</p>
+                  </div>
+                  <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center shrink-0">
+                    <i data-lucide="baby" class="w-6 h-6"></i>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="bg-cream rounded-2xl p-4 border border-sage-100">
+                    <span class="text-xs text-gray-500 block">Usia Kehamilan Saat Ini</span>
+                    <p id="res-gestational-age" class="font-heading font-bold text-lg text-charcoal mt-1">-</p>
+                  </div>
+                  <div class="bg-peach-50 rounded-2xl p-4 border border-peach-200">
+                    <span class="text-xs text-gray-500 block">Fase Kehamilan</span>
+                    <p id="res-trimester" class="font-heading font-bold text-lg text-peach-500 mt-1">-</p>
+                  </div>
+                </div>
+
+                <div class="bg-sage-50 rounded-2xl p-4 border border-sage-200">
+                  <h4 class="font-heading font-bold text-sm text-sage-800 flex items-center gap-2">
+                    <i data-lucide="info" class="w-4 h-4 text-sage-600"></i>
+                    Saran Pemeriksaan Bidan:
+                  </h4>
+                  <p id="res-advice" class="text-xs sm:text-sm text-gray-700 mt-1.5 leading-relaxed">-</p>
+                </div>
+
+                <div class="pt-1">
+                  <a href="#reservasi" onclick="preselectService('Pemeriksaan Kehamilan (ANC)')" class="inline-flex items-center justify-center gap-2 w-full bg-sage-600 hover:bg-sage-700 text-white font-semibold text-sm py-3.5 rounded-xl transition">
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    Jadwalkan Pemeriksaan Kehamilan Sekarang
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FORM RESERVASI ONLINE (TERINTEGRASI WHATSAPP) -->
+    <section id="reservasi" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-cream rounded-3xl border border-sage-200 shadow-sm p-6 sm:p-10 lg:p-12">
+          <div class="text-center max-w-2xl mx-auto mb-8">
+            <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Pendaftaran Cepat</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-charcoal mt-1">
+              Formulir Reservasi Janji Temu Online
+            </h2>
+            <p class="text-sm sm:text-base text-gray-600 mt-2">
+              Kirim pertanyaan janji temu melalui WhatsApp. Jadwal dan ketersediaan layanan perlu dikonfirmasi langsung kepada Bidan Aiyani.
+            </p>
+          </div>
+
+          <form id="reservation-form" class="grid sm:grid-cols-2 gap-5">
+            <!-- Nama Bunda -->
+            <div>
+              <label for="res-nama" class="block text-sm font-semibold text-charcoal mb-1.5">Nama Lengkap Bunda <span class="text-red-500">*</span></label>
+              <input
+                type="text"
+                id="res-nama"
+                required
+                placeholder="Contoh: Ny. Rina Kartika"
+                class="w-full px-4 py-3.5 rounded-xl bg-white border border-sage-200 text-charcoal focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200"
+              />
+            </div>
+
+            <!-- Nomor WhatsApp -->
+            <div>
+              <label for="res-wa" class="block text-sm font-semibold text-charcoal mb-1.5">Nomor WhatsApp Aktif <span class="text-red-500">*</span></label>
+              <input
+                type="tel"
+                id="res-wa"
+                required
+                placeholder="Contoh: 081234567890"
+                class="w-full px-4 py-3.5 rounded-xl bg-white border border-sage-200 text-charcoal focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200"
+              />
+            </div>
+
+            <!-- Pilihan Layanan -->
+            <div>
+              <label for="res-layanan" class="block text-sm font-semibold text-charcoal mb-1.5">Pilihan Layanan Kebidanan <span class="text-red-500">*</span></label>
+              <select
+                id="res-layanan"
+                required
+                class="w-full px-4 py-3.5 rounded-xl bg-white border border-sage-200 text-charcoal focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200"
+              >
+                <option value="">-- Pilih Layanan --</option>
+                <option value="Pemeriksaan Kehamilan (ANC)">Pemeriksaan Kehamilan (ANC)</option>
+                <option value="Persalinan">Persalinan</option>
+                <option value="Pemeriksaan Nifas & Laktasi">Pemeriksaan Nifas & Laktasi (PNC)</option>
+                <option value="Perawatan Bayi Baru Lahir">Perawatan Bayi Baru Lahir</option>
+                <option value="Pelayanan Keluarga Berencana (KB)">Pelayanan Keluarga Berencana (KB)</option>
+                <option value="Mom & Baby Care">Mom & Baby Care</option>
+                <option value="Home Care">Home Care</option>
+                <option value="Newborn Photoshoot">Newborn Photoshoot</option>
+              </select>
+            </div>
+
+            <!-- Tanggal Kunjungan -->
+            <div>
+              <label for="res-tanggal" class="block text-sm font-semibold text-charcoal mb-1.5">Rencana Tanggal Kunjungan <span class="text-red-500">*</span></label>
+              <input
+                type="date"
+                id="res-tanggal"
+                required
+                class="w-full px-4 py-3.5 rounded-xl bg-white border border-sage-200 text-charcoal focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200"
+              />
+            </div>
+
+            <!-- Waktu Kunjungan -->
+            <div class="sm:col-span-2">
+              <p class="text-sm text-gray-600 bg-sage-50 border border-sage-200 rounded-xl p-4">
+                Jadwal janji temu akan dikonfirmasi melalui WhatsApp. Formulir ini tidak mengunci jadwal secara otomatis.
+              </p>
+            </div>
+
+            <!-- Keluhan / Catatan -->
+            <div class="sm:col-span-2">
+              <label for="res-catatan" class="block text-sm font-semibold text-charcoal mb-1.5">Keluhan atau Catatan Tambahan (Opsional)</label>
+              <textarea
+                id="res-catatan"
+                rows="3"
+                placeholder="Tuliskan pertanyaan atau kebutuhan layanan yang ingin dikonfirmasi."
+                class="w-full px-4 py-3 rounded-xl bg-white border border-sage-200 text-charcoal focus:outline-none focus:border-sage-600 focus:ring-2 focus:ring-sage-200"
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="sm:col-span-2 pt-2">
+              <button
+                type="submit"
+                class="w-full bg-sage-600 hover:bg-sage-700 text-white font-heading font-bold text-base py-4 rounded-2xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2.5"
+              >
+                <i data-lucide="send" class="w-5 h-5"></i>
+                Kirim Permintaan via WhatsApp
+              </button>
+              <p id="reservation-feedback" class="hidden mt-3 text-center text-sm text-sage-700 font-medium bg-sage-100 py-2.5 px-4 rounded-xl">
+                Jika WhatsApp tidak terbuka otomatis,
+                <a id="reservation-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="font-bold underline">buka WhatsApp di sini</a>.
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. JADWAL PRAKTIK, FASILITAS & LOKASI -->
+    <section id="jadwal-lokasi" class="py-16 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto">
+          <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Kenyamanan & Aksesibilitas</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-charcoal mt-1">
+            Informasi Kunjungan & Lokasi
+          </h2>
+        </div>
+
+        <!-- Ilustrasi layanan yang tercantum pada profil publik -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-white rounded-2xl overflow-hidden border border-sage-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=80"
+              alt="Ilustrasi layanan pemeriksaan kehamilan"
+              class="w-full h-44 object-cover"
+              onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23E2ECE5%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%233B6347%22>Ruang Periksa ANC</text></svg>'"
+            />
+            <div class="p-4">
+              <h3 class="font-heading font-bold text-base text-charcoal">Kehamilan & Persalinan</h3>
+              <p class="text-xs text-gray-500 mt-1">Tanyakan layanan, jadwal, dan ketersediaan secara langsung.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-sage-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=600&q=80"
+              alt="Ilustrasi layanan persalinan"
+              class="w-full h-44 object-cover"
+              onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23FDF2F0%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%234A7C59%22>Ilustrasi Layanan</text></svg>'"
+            />
+            <div class="p-4">
+              <h3 class="font-heading font-bold text-base text-charcoal">Nifas & Laktasi</h3>
+              <p class="text-xs text-gray-500 mt-1">Hubungi Bidan Aiyani untuk detail layanan yang tersedia.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-sage-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=600&q=80"
+              alt="Ilustrasi perawatan ibu dan bayi"
+              class="w-full h-44 object-cover"
+              onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23E2ECE5%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%233B6347%22>Ruang Rawat Nifas</text></svg>'"
+            />
+            <div class="p-4">
+              <h3 class="font-heading font-bold text-base text-charcoal">Mom & Baby Care</h3>
+              <p class="text-xs text-gray-500 mt-1">Konfirmasikan pilihan perawatan dan jadwal sebelum berkunjung.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl overflow-hidden border border-sage-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80"
+              alt="Ilustrasi kunjungan perawatan di rumah"
+              class="w-full h-44 object-cover"
+              onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22><rect fill=%22%23FDF2F0%22 width=%22400%22 height=%22300%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%234A7C59%22>Ruang Tunggu & Pojok Laktasi</text></svg>'"
+            />
+            <div class="p-4">
+              <h3 class="font-heading font-bold text-base text-charcoal">Home Care & Newborn Photoshoot</h3>
+              <p class="text-xs text-gray-500 mt-1">Tanyakan cakupan area dan ketersediaan layanan melalui WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabel Jadwal & Peta Lokasi -->
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <!-- Tabel Jadwal Praktik -->
+          <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-sage-100 shadow-sm">
+            <h3 class="font-heading font-bold text-xl text-charcoal mb-4 flex items-center gap-2">
+              <i data-lucide="clock" class="w-5 h-5 text-sage-600"></i>
+              Jam Operasional & Janji Temu
+            </h3>
+
+            <p class="text-sm text-gray-600 leading-relaxed">
+              Jam praktik dan jadwal layanan terbaru belum dicantumkan secara terperinci pada informasi publik yang tersedia. Hubungi Bidan Aiyani sebelum datang untuk mengonfirmasi jam buka, membuat janji, dan memastikan layanan yang dibutuhkan tersedia.
+            </p>
+            <a href="https://wa.me/6285777767001?text=Halo%20Bidan%20Aiyani%2C%20saya%20ingin%20menanyakan%20jadwal%20praktik." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-sage-700 bg-sage-100 hover:bg-sage-200 px-4 py-2.5 rounded-xl transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              Tanyakan Jadwal via WhatsApp
+            </a>
+          </div>
+
+          <!-- Alamat & Embed Google Maps -->
+          <div class="lg:col-span-6 bg-white rounded-3xl p-6 sm:p-8 border border-sage-100 shadow-sm space-y-4">
+            <h3 class="font-heading font-bold text-xl text-charcoal flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-5 h-5 text-sage-600"></i>
+              Alamat & Petunjuk Arah
+            </h3>
+            <p class="text-sm text-gray-600 leading-relaxed">
+              <strong>Praktik Mandiri Bidan Aiyani</strong><br />
+              Jl. Pd. Aries No. 133, RT 14/RW 04, Setu, Kecamatan Setu, Kota Tangerang Selatan, Banten 15343.
+            </p>
+
+            <div class="rounded-2xl overflow-hidden border border-sage-200 h-56 bg-sage-50">
+              <iframe
+                title="Lokasi Praktik Mandiri Bidan Aiyani"
+                src="https://maps.google.com/maps?q=Bidan%20Aiyani%2C%20Jl.%20Pd.%20Aries%20No.133%2C%20Setu%2C%20Tangerang%20Selatan&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Bidan%20Aiyani%2C%20Jl.%20Pd.%20Aries%20No.133%2C%20Setu%2C%20Tangerang%20Selatan"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-semibold text-sage-700 bg-sage-100 hover:bg-sage-200 px-4 py-2.5 rounded-xl transition"
+              >
+                <i data-lucide="navigation" class="w-4 h-4"></i>
+                Buka di Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EDUKASI KESEHATAN IBU & ANAK + FAQ -->
+    <section id="edukasi" class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+        <!-- Artikel Edukasi -->
+        <div>
+          <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Pojok Edukasi Bunda</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-charcoal mt-1">
+              Panduan Kesehatan Kehamilan & Buah Hati
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <!-- Artikel 1 -->
+            <article class="bg-cream rounded-3xl overflow-hidden border border-sage-100 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+              <div>
+                <img
+                  src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=80"
+                  alt="Tanda Bahaya Kehamilan"
+                  class="w-full h-48 object-cover"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22><rect fill=%22%23E2ECE5%22 width=%22400%22 height=%22250%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%233B6347%22>Edukasi Kehamilan</text></svg>'"
+                />
+                <div class="p-6">
+                  <span class="inline-block text-xs font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-full">Kesehatan Kehamilan</span>
+                  <h3 class="font-heading font-bold text-lg text-charcoal mt-3">
+                    7 Tanda Bahaya Kehamilan yang Wajib Segera Diperiksakan
+                  </h3>
+                  <p class="text-sm text-gray-600 mt-2 line-clamp-3">
+                    Kenali gejala seperti perdarahan, sakit kepala hebat disertai pandangan kabur, hingga gerakan janin berkurang agar Bunda dan bayi selalu aman.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <button onclick="openArticleModal('tanda-bahaya')" class="inline-flex items-center gap-1.5 text-sm font-bold text-sage-600 hover:text-sage-800 transition">
+                  Baca Selengkapnya
+                  <i data-lucide="book-open" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Artikel 2 -->
+            <article class="bg-cream rounded-3xl overflow-hidden border border-sage-100 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+              <div>
+                <img
+                  src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=600&q=80"
+                  alt="Persiapan Tas Bersalin"
+                  class="w-full h-48 object-cover"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22><rect fill=%22%23FDF2F0%22 width=%22400%22 height=%22250%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%234A7C59%22>Persiapan Persalinan</text></svg>'"
+                />
+                <div class="p-6">
+                  <span class="inline-block text-xs font-semibold text-peach-500 bg-peach-100 px-3 py-1 rounded-full">Persiapan Persalinan</span>
+                  <h3 class="font-heading font-bold text-lg text-charcoal mt-3">
+                    Checklist Tas Bersalin (Hospital Bag) di Usia 36 Minggu
+                  </h3>
+                  <p class="text-sm text-gray-600 mt-2 line-clamp-3">
+                    Daftar perlengkapan penting untuk Bunda, bayi baru lahir, serta dokumen administrasi yang sebaiknya sudah siap di dekat pintu sebelum kontraksi datang.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <button onclick="openArticleModal('tas-bersalin')" class="inline-flex items-center gap-1.5 text-sm font-bold text-sage-600 hover:text-sage-800 transition">
+                  Baca Selengkapnya
+                  <i data-lucide="book-open" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </article>
+
+            <!-- Artikel 3 -->
+            <article class="bg-cream rounded-3xl overflow-hidden border border-sage-100 flex flex-col justify-between shadow-sm hover:shadow-md transition">
+              <div>
+                <img
+                  src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=600&q=80"
+                  alt="Tips Sukses ASI Eksklusif"
+                  class="w-full h-48 object-cover"
+                  onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22><rect fill=%22%23E2ECE5%22 width=%22400%22 height=%22250%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-size=%2216%22 fill=%22%233B6347%22>Edukasi Laktasi</text></svg>'"
+                />
+                <div class="p-6">
+                  <span class="inline-block text-xs font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-full">Laktasi & Menyusui</span>
+                  <h3 class="font-heading font-bold text-lg text-charcoal mt-3">
+                    Kunci Sukses ASI Eksklusif 6 Bulan Pertama Tanpa Stres
+                  </h3>
+                  <p class="text-sm text-gray-600 mt-2 line-clamp-3">
+                    Memahami konsep pelekatan yang benar (latch-on), tanda kecukupan ASI pada bayi baru lahir, dan peran pijat oksitosin untuk melancarkan ASI.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <button onclick="openArticleModal('asi-eksklusif')" class="inline-flex items-center gap-1.5 text-sm font-bold text-sage-600 hover:text-sage-800 transition">
+                  Baca Selengkapnya
+                  <i data-lucide="book-open" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-10">
+            <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Pertanyaan Umum</span>
+            <h2 class="font-heading font-bold text-2xl sm:text-3xl text-charcoal mt-1">
+              Hal yang Sering Ditanyakan Pasien (FAQ)
+            </h2>
+          </div>
+
+          <div class="space-y-3" id="faq-container">
+            <!-- FAQ 1 -->
+            <div class="faq-item border border-sage-200 rounded-2xl bg-cream overflow-hidden">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-heading font-bold text-base text-charcoal hover:bg-sage-50 transition">
+                <span>Apakah PMB menerima pasien BPJS Kesehatan atau asuransi swasta?</span>
+                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-sage-600 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-answer hidden px-5 pb-5 text-sm text-gray-600 leading-relaxed border-t border-sage-100 pt-3">
+                Informasi penerimaan BPJS atau asuransi belum tercantum pada profil publik. Silakan tanyakan langsung melalui WhatsApp sebelum berkunjung.
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item border border-sage-200 rounded-2xl bg-cream overflow-hidden">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-heading font-bold text-base text-charcoal hover:bg-sage-50 transition">
+                <span>Dokumen apa saja yang perlu dibawa saat periksa hamil atau bersalin?</span>
+                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-sage-600 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-answer hidden px-5 pb-5 text-sm text-gray-600 leading-relaxed border-t border-sage-100 pt-3">
+                Persyaratan dapat berbeda sesuai layanan. Tanyakan kepada Bidan Aiyani saat membuat janji; bila ada, siapkan Buku KIA dan catatan pemeriksaan sebelumnya.
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item border border-sage-200 rounded-2xl bg-cream overflow-hidden">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-heading font-bold text-base text-charcoal hover:bg-sage-50 transition">
+                <span>Metode pembayaran apa saja yang tersedia di klinik?</span>
+                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-sage-600 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-answer hidden px-5 pb-5 text-sm text-gray-600 leading-relaxed border-t border-sage-100 pt-3">
+                Informasi metode pembayaran dan biaya belum tersedia pada profil publik. Konfirmasikan langsung sebelum kunjungan.
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item border border-sage-200 rounded-2xl bg-cream overflow-hidden">
+              <button type="button" class="faq-btn w-full flex items-center justify-between p-5 text-left font-heading font-bold text-base text-charcoal hover:bg-sage-50 transition">
+                <span>Apakah suami diperbolehkan mendampingi di dalam ruang bersalin?</span>
+                <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-sage-600 transition-transform duration-300 shrink-0"></i>
+              </button>
+              <div class="faq-answer hidden px-5 pb-5 text-sm text-gray-600 leading-relaxed border-t border-sage-100 pt-3">
+                Kebijakan pendampingan bergantung pada layanan dan kondisi praktik. Tanyakan terlebih dahulu kepada Bidan Aiyani.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. REFERENSI PUBLIK -->
+    <section class="py-16 lg:py-20 bg-peach-50/60 border-t border-peach-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-sage-600 font-semibold text-sm uppercase tracking-wider">Informasi Publik</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-charcoal mt-1">
+            Lihat Profil dan Ulasan Terbaru
+          </h2>
+          <p class="text-sm text-gray-600 mt-3">Informasi bisnis, jam buka, foto, dan ulasan dapat berubah. Lihat sumber publik terbaru atau hubungi praktik secara langsung.</p>
+        </div>
+        <div class="text-center">
+          <a href="https://www.google.com/maps/search/?api=1&query=Bidan%20Aiyani%2C%20Jl.%20Pd.%20Aries%20No.133%2C%20Setu%2C%20Tangerang%20Selatan" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-sage-600 hover:bg-sage-700 text-white font-semibold px-6 py-3 rounded-xl transition">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+            Buka Profil Bidan Aiyani di Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-sage-800 text-sage-100 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-sage-700">
+        <!-- Brand -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-3 text-white">
+            <div class="w-10 h-10 rounded-xl bg-sage-600 flex items-center justify-center">
+              <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+            </div>
+            <span class="font-heading font-bold text-lg">PMB Bidan Aiyani</span>
+          </div>
+          <p class="text-xs sm:text-sm text-sage-200 leading-relaxed">
+            Informasi layanan ibu dan bayi dari Praktik Mandiri Bidan Aiyani di Setu, Tangerang Selatan.
+          </div>
+        </div>
+
+        <!-- Tautan Cepat -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-3">Menu Utama</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#beranda" class="hover:text-peach-200 transition">Beranda</a></li>
+            <li><a href="#profil" class="hover:text-peach-200 transition">Tentang Bidan</a></li>
+            <li><a href="#layanan" class="hover:text-peach-200 transition">Layanan Kebidanan</a></li>
+            <li><a href="#kalkulator-hpl" class="hover:text-peach-200 transition">Kalkulator HPL</a></li>
+            <li><a href="#reservasi" class="hover:text-peach-200 transition">Reservasi Online</a></li>
+          </ul>
+        </div>
+
+        <!-- Informasi Jadwal -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-3">Jadwal Praktik</h4>
+          <ul class="space-y-2 text-sm text-sage-200">
+            <li>Hubungi praktik untuk jam buka terbaru.</li>
+            <li>Konfirmasikan jadwal dan ketersediaan layanan sebelum datang.</li>
+            <li><a href="https://wa.me/6285777767001" target="_blank" rel="noopener noreferrer" class="text-peach-200 underline">Chat WhatsApp: 0857-7776-7001</a></li>
+          </ul>
+        </div>
+
+        <!-- Kontak -->
+        <div>
+          <h4 class="font-heading font-bold text-white text-base mb-3">Hubungi Kami</h4>
+          <ul class="space-y-2.5 text-sm text-sage-200">
+            <li class="flex items-start gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-peach-400 shrink-0 mt-1"></i>
+              <span>Jl. Pd. Aries No. 133, RT 14/RW 04, Setu, Tangerang Selatan 15343</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-peach-400 shrink-0"></i>
+              <a href="tel:+6285777767001">0857-7776-7001</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="camera" class="w-4 h-4 text-peach-400 shrink-0"></i>
+              <a href="https://www.instagram.com/bidan.aiyani/" target="_blank" rel="noopener noreferrer">@bidan.aiyani</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-sage-300 gap-2">
+        <p>© 2026 Praktik Mandiri Bidan Aiyani. Hak Cipta Dilindungi.</p>
+        <p>Informasi pada website ini bersifat edukatif dan tidak menggantikan pemeriksaan medis langsung.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CONTACT BUTTON -->
+  <a
+    href="https://wa.me/6285777767001?text=Halo%20Bidan%20Aiyani%2C%20saya%20ingin%20bertanya%20tentang%20layanan."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Hubungi Bidan Aiyani melalui WhatsApp"
+    class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-heading font-bold text-sm px-5 py-3.5 rounded-full shadow-xl hover:shadow-2xl transition-all group"
+  >
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="hidden sm:inline">Hubungi Bidan</span>
+  </a>
+
+  <!-- MODAL DETAIL LAYANAN -->
+  <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-sage-100 relative animate-modal">
+      <button onclick="closeServiceModal()" aria-label="Tutup Modal" class="absolute top-5 right-5 p-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div id="modal-service-badge" class="inline-flex items-center gap-2 text-xs font-semibold bg-sage-100 text-sage-700 px-3 py-1 rounded-full mb-3">
+        Detail Layanan
+      </div>
+      <h3 id="modal-service-title" class="font-heading font-bold text-2xl text-charcoal">Nama Layanan</h3>
+      <p id="modal-service-duration" class="text-xs font-semibold text-peach-500 mt-1">Informasi Layanan</p>
+
+      <p id="modal-service-desc" class="text-sm text-gray-600 mt-4 leading-relaxed">
+        Deskripsi layanan.
+      </p>
+
+      <div class="mt-5 bg-cream rounded-2xl p-4 border border-sage-100">
+        <h4 class="font-heading font-bold text-sm text-charcoal mb-2">Persiapan Sebelum Kunjungan:</h4>
+        <ul id="modal-service-prep" class="space-y-1.5 text-xs sm:text-sm text-gray-700 list-disc list-inside">
+        </ul>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <button id="modal-book-btn" type="button" class="flex-1 bg-sage-600 hover:bg-sage-700 text-white font-semibold text-sm py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2">
+          <i data-lucide="calendar-check" class="w-4 h-4"></i>
+          Reservasi Layanan Ini
+        </button>
+        <button onclick="closeServiceModal()" type="button" class="py-3.5 px-5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-600 hover:bg-gray-50 transition">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL BACA ARTIKEL EDUKASI -->
+  <div id="article-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/60 backdrop-blur-xs">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col shadow-2xl border border-sage-100 relative animate-modal">
+      <div class="p-6 sm:px-8 border-b border-gray-100 flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-article-category" class="inline-block text-xs font-semibold text-sage-700 bg-sage-100 px-3 py-1 rounded-full">Kategori</span>
+          <h3 id="modal-article-title" class="font-heading font-bold text-xl sm:text-2xl text-charcoal mt-2">Judul Artikel</h3>
+          <p class="text-xs text-gray-500 mt-1">Informasi edukatif umum, bukan diagnosis atau pengganti konsultasi tenaga kesehatan.</p>
+        </div>
+        <button onclick="closeArticleModal()" aria-label="Tutup Artikel" class="p-2 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 shrink-0 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="modal-article-content" class="p-6 sm:px-8 overflow-y-auto space-y-4 text-sm sm:text-base text-gray-700 leading-relaxed">
+      </div>
+
+      <div class="p-5 sm:px-8 border-t border-gray-100 bg-cream rounded-b-3xl flex items-center justify-between">
+        <span class="text-xs text-gray-500">Punya pertanyaan seputar topik ini?</span>
+        <a href="#reservasi" onclick="closeArticleModal()" class="inline-flex items-center gap-1.5 bg-sage-600 hover:bg-sage-700 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-xl transition">
+          Konsultasi dengan Bidan
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="assets/css/js/main.js"></script>
+</body>
+</html>
